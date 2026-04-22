@@ -1,0 +1,628 @@
+/* menu */
+.cabeca {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 400px;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.cab1, .cab2 {
+  display: flex;
+  gap: 60px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.logo {
+  height: 80px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.cabeca a {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.cabeca a:hover {
+  color: #ad9966;
+}
+
+
+
+/*submenu do blog*/
+.dropdown {
+    position: relative;
+}
+.submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+    width: 180px;
+
+    display: none;
+}
+.submenu li {
+    padding: 10px 20px;
+}
+.submenu li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+.submenu li:hover {
+    background: #f5f5f5;
+}
+.dropdown:hover .submenu {
+    display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+.banner-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: white;
+  margin-top: 80px; 
+  padding: 0 140px;  
+  box-sizing: border-box;
+  position: relative;
+}
+
+#sec01 {
+  width: 80%;
+  height: 80vh;
+  left: 10%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  text-align: center;
+  
+}
+
+#roof {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#roof p {
+  font-size: 48px;
+    letter-spacing: 7.5px;
+    line-height: 1.5;
+    font-size: 48px;
+    text-transform: uppercase;
+    font-weight: normal;
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+hr {
+  border: 0;
+  border-bottom: solid 1px white;
+  margin: 10px 0;
+  width: 400px;
+}
+
+#roof span {
+  font-size: 18px;
+  text-transform: uppercase;
+  color: white;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 3px;
+}
+
+.seta-baixo {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.seta-baixo img {
+  width: 40px;
+}
+
+
+
+
+.seta-baixo {
+    position: absolute;
+    bottom: -60px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+
+.seta-baixo img {
+    width: 40px; 
+}
+
+
+
+/* imagem + texto meio*/
+.pão {
+    display: flex;
+    align-items: center;
+    padding: 100px;
+}
+.imagempão {
+    width: 200%;
+    margin-top: 100px;
+}
+.imagempão img {
+    width: 100%;
+}
+.textopão {
+
+    padding: 50px;
+    position: relative;
+    left: 7%;
+}
+.textopão h3 {
+     font-family: 'Playfair Display', serif;
+    letter-spacing: 7.5px;
+    line-height: 1.5;
+    text-transform: uppercase;
+    font-weight: normal;
+    font-size: 70px;
+    margin-bottom: 20px;
+}
+.textopão p {
+    font-size: 20px;
+    color: #777;
+    line-height: 1.6;
+    width: 70%;
+}
+
+
+
+
+
+
+.rt-dark-footer {
+    background-color: #04091e; /* Cor exata do fundo */
+    padding: 80px 0 40px 0;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.rt-dark-container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Flexbox para separar os links da newsletter */
+.rt-footer-main {
+    display: flex;
+    justify-content: flex-start; /* Alinha links no começo */
+    margin-bottom: 60px;
+}
+
+/* Colunas de Links Estreitas */
+.rt-footer-col {
+    width: 160px; /* Largura fixa para ficarem próximas */
+    flex-shrink: 0;
+}
+
+.rt-footer-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.rt-footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.rt-footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.rt-footer-col ul li a {
+    color: #777; /* Cor cinza dos links */
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+/* Newsletter totalmente na direita */
+.rt-newsletter-section {
+    margin-left: auto; /* Empurra para o final da linha */
+    width: 320px;
+}
+
+.rt-news-text {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.rt-news-input-group {
+    display: flex;
+    background: rgba(255,255,255,0.05); /* Fundo sutil do input */
+}
+
+.rt-news-input {
+    flex: 1;
+    background: transparent;
+    border: 1px solid #333;
+    padding: 10px 15px;
+    color: #fff;
+    font-size: 12px;
+    outline: none;
+}
+
+.rt-news-btn {
+    background: #b59461; /* Cor dourada do botão */
+    border: 1px solid #b59461;
+    color: #fff;
+    padding: 0 18px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Barra inferior de Copyright e Social */
+.rt-footer-bottom {
+    border-top: 1px solid #191d34;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rt-copy-text {
+    color: #777;
+    font-size: 13px;
+}
+
+.rt-gold-link {
+    color: #b59461;
+}
+
+/* Quadrados das Redes Sociais no canto direito */
+.rt-social-container {
+    display: flex;
+    gap: 8px;
+}
+
+.rt-social-box {
+    width: 35px;
+    height: 35px;
+    background: #191d34; /* Fundo escuro do quadrado */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.rt-social-box:hover {
+    background: #b59461;
+}
+
+/* Container da Seção */
+.chef-section {
+    width: 100%;
+    background-color: #fff;
+    position: relative;
+}
+
+.chef-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-size: 0;
+    /* Remove o espaço entre inline-blocks */
+    position: relative;
+}
+
+/* Configuração das Colunas */
+.chef-col-text {
+    display: inline-block;
+    width: 45%;
+    vertical-align: middle;
+    padding-right: 50px;
+    font-size: 14px;
+    /* Restaura o tamanho da fonte para o texto */
+    box-sizing: border-box;
+}
+
+.chef-col-image {
+    display: inline-block;
+    width: 55%;
+    vertical-align: middle;
+    font-size: 0;
+    /* Evita gaps na imagem */
+    box-sizing: border-box;
+}
+
+/* Tipografia */
+.chef-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 0 0 30px 0;
+    line-height: 1.1;
+    color: #1a1a1a;
+}
+
+.chef-desc {
+    color: #777;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Assinatura com Position */
+.signature-box {
+    position: relative;
+    display: block;
+    margin-top: 10px;
+}
+
+.signature-box img {
+    max-width: 180px;
+    height: auto;
+    display: block;
+}
+
+/* Imagem do Chef */
+.chef-photo-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.chef-photo-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+
+
+.menu-cta-section {
+    width: 100%;
+    padding: 60px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+.menu-cta-container {
+    display: inline-block;
+    position: relative;
+    width: 80%;
+    /* Ajustado para dar respiro às setas */
+    max-width: 1100px;
+}
+
+.plate-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.bg-plate {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* Caixa Branca - Tamanhos Reduzidos */
+.cta-overlay-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 40px;
+    width: 50%;
+    max-width: 400px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.cta-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 20px;
+    /* Diminuído */
+    margin: 0;
+    letter-spacing: 1px;
+    color: #1a1a1a;
+    font-weight: 400;
+}
+
+.cta-line {
+    width: 60px;
+    /* Mais curta */
+    height: 1px;
+    background: #ebebeb;
+    margin: 12px auto;
+}
+
+.cta-subtitle {
+    font-size: 13px;
+    /* Diminuído para estilo legenda */
+    color: #888;
+    margin: 0;
+    font-family: sans-serif;
+    letter-spacing: 0.5px;
+}
+
+/* Setas Fora */
+.cta-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.cta-arrow img {
+    width: 45px;
+    height: auto;
+    opacity: 0.3;
+}
+
+.arrow-prev {
+    left: -60px;
+}
+
+.arrow-next {
+    right: -60px;
+}
+
+.footer {
+    background-color: #04091e;
+    color: #777777;
+    padding: 80px 0 40px 0;
+    text-align: center;
+    /* Centraliza os inline-blocks pais */
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+    /* Reseta o texto para a esquerda dentro das colunas */
+}
+
+.footer-col {
+    display: inline-block;
+    vertical-align: top;
+    width: 18%;
+    /* Ajuste para caber 5 colunas */
+    margin-bottom: 40px;
+}
+
+.newsletter {
+    width: 25%;
+    /* Coluna da newsletter é um pouco maior */
+}
+
+/* Estilização de Texto */
+.footer-col h3 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+ .footer-col ul li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Input e Botão com Position */
+.input-group {
+    position: relative;
+    width: 100%;
+}
+
+.input-group input {
+    background: transparent;
+    border: 1px solid #333;
+    padding: 10px;
+    width: 100%;
+    color: #fff;
+    box-sizing: border-box;
+}
+
+.btn-arrow {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 40px;
+    background-color: #b69d74;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Linha Divisória */
+.separator {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 40px 0;
+}
+
+/* Parte de Baixo */
+.footer-bottom {
+    position: relative;
+    display: block;
+}
+
+.copyright {
+    display: inline-block;
+}
+
+.highlight {
+    color: #b69d74;
+}
+
+.social-icons {
+    display: inline-block;
+    position: absolute;
+    right: 0;
+}
+
+.icon {
+    display: inline-block;
+    background: #191d34;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    margin-left: 5px;
+    color: #fff;
+}
